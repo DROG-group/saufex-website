@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-02"
 updated: "2026-12-02"
 description: "The developing argument on why to democratize and decentralize decision-making regarding information interference."
-draft: true
+draft: false
 ---
 ## Introduction
 Throughout the blog posts, an argument develops that supports and helps legitimize a key SAUFEX objective: to democratize and decentralize decision-making regarding information interference.\
