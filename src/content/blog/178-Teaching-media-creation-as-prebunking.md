@@ -1,6 +1,6 @@
 ---
-title: "(177) Teaching media creation as prebunking"
-slug: "177-Teaching-media-creation-as-prebunking"
+title: "(178) Teaching media creation as prebunking"
+slug: "178-Teaching-media-creation-as-prebunking"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-25"
 updated: "2027-01-25"
