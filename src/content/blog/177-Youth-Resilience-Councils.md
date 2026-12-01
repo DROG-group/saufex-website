@@ -1,6 +1,6 @@
 ---
-title: "(176) Youth Resilience Councils"
-slug: "176-Youth-Resilience-Councils"
+title: "(177) Youth Resilience Councils"
+slug: "177-Youth-Resilience-Councils"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-22"
 updated: "2027-01-22"
