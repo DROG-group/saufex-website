@@ -1,6 +1,6 @@
 ---
-title: "(175) Think and talk"
-slug: "175-Think-and-talk"
+title: "(176) Think and talk"
+slug: "176-Think-and-talk"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-20"
 updated: "2027-01-20"
