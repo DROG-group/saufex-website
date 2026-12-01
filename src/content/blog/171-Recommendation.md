@@ -1,6 +1,6 @@
 ---
-title: "(170) Recommendation"
-slug: "170-Recommendation"
+title: "(171) Recommendation"
+slug: "171-Recommendation"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-06"
 updated: "2027-01-06"
