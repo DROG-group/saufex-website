@@ -1,6 +1,6 @@
 ---
-title: "(174) Vox pop"
-slug: "174-Vox-pop"
+title: "(175) Vox pop"
+slug: "175-Vox-pop"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-18"
 updated: "2027-01-18"
