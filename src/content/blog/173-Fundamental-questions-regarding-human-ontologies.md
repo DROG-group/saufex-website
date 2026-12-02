@@ -1,6 +1,6 @@
 ---
-title: "(172) Fundamental questions regarding human ontologies"
-slug: "172-Fundamental-questions-regarding-human-ontologies"
+title: "(173) Fundamental questions regarding human ontologies"
+slug: "173-Fundamental-questions-regarding-human-ontologies"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-08"
 updated: "2027-01-08"
