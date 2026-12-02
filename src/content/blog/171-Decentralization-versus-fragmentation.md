@@ -2,8 +2,8 @@
 title: "(171) Decentralization versus fragmentation"
 slug: "171-Decentralization-versus-fragmentation"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-01"
-updated: "2027-01-01"
+date: "2027-01-04"
+updated: "2027-01-04"
 description: "On what the concepts have in common and how they radically differ."
 draft: true
 --- 
