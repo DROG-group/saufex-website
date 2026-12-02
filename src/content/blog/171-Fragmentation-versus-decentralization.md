@@ -8,7 +8,7 @@ description: "On what the concepts have in common and how they radically differ.
 draft: true
 --- 
 ## Introduction
-Often decentralisation is confused with fragmentation. oBth describe systems where the individual parts do not neatly add up to a single, coherent whole.
+Often decentralisation is confused with fragmentation. Both describe systems where the individual parts do not neatly add up to a single, coherent whole.
 ## The core difference
 Fragmentation triggers a negative spiral. Decentralisation triggers a positive spiral.
 ## Fragmentation
