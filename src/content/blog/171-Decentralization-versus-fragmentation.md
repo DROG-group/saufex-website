@@ -10,7 +10,7 @@ draft: true
 ## Introduction
 Often decentralisation is confused with fragmentation. Both describe systems where the individual parts do not neatly add up to a single, coherent whole.
 ## The core difference
-Fragmentation may trigger a negative spiral towards dislocation and depleted societal resilience. Decentralisation triggers a positive spiral towards psychosocial integration and enhanced societal resilience.
+Fragmentation may trigger a negative spiral towards dislocation and depleted societal resilience. Decentralisation, when combined with democratisation, may trigger a positive spiral towards psychosocial integration and enhanced societal resilience.
 ## Fragmentation
 Fragmentation may negatively impact the level of experienced basic needs by individuals. The experience of belonging is undermined by increasing polarisation and alienation; the experience of autonomy is undermined by an experience of learned helplessness, a state in which we unjustly feel we have no agency; the experience of achievement is undermined by relativism and nihilism, leading to a loss of shared standards, meaningful objectives or confidence that effort makes a difference; the experience of safety is undermined by highlighted real or imagined threats to our physical and psychological health without providing solutions. These negatively impacted experiences inturn trigger more fragmentation.
 ## Decentralisation
