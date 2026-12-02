@@ -2,8 +2,8 @@
 title: "(170) Recommendations for encountering external personal ontologies without prematurely assimilating them"
 slug: "170-Recommendations-for-encountering-external-personal-ontologies-without-prematurely-assimilating-them"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-04"
-updated: "2027-01-04"
+date: "2027-01-01"
+updated: "2027-01-01"
 description: "Fourteen stages of listening, reflecting, and evaluating."
 draft: true
 ---
