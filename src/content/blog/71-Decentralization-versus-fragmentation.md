@@ -1,6 +1,6 @@
 ---
-title: "(171) Fragmentation versus decentralization"
-slug: "171-Fragmentation-versus-decentralization"
+title: "(171) Decentralization versus fragmentation"
+slug: "171-Decentralization-versus-fragmentation"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-01"
 updated: "2027-01-01"
