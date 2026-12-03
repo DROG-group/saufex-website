@@ -1,6 +1,6 @@
 ---
-title: "(177) Think and talk"
-slug: "177-Think-and-talk"
+title: "(178) Think and talk"
+slug: "178-Think-and-talk"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-20"
 updated: "2027-01-20"
@@ -8,7 +8,7 @@ description: "A fourth mechanism to understand external ontologies beyond listen
 draft: true
 ---
 ## Introduction
-To support students from going from step one (to listen without immediate reaction or judgment) to step two (avoiding premature assimilation of an external personal ontology) - see: [blog post 171](https://saufex.eu/insights/171-Fundamental-questions-regarding-human-ontologies/), students also need instruments to try and overcome defensiveness in communication. In our book ([e-book](https://jumpshare.com/share/l9PdhpCFTOq2KePRFJgP); [pdf](https://interdemocracy.wordpress.com/interdemocracy-english-pdf/)) we propose the element “Think and talk”, based on the book *Thanks for the feedback* by Douglas Stone and Sheila Heen.
+To support students from going from step one (to listen without immediate reaction or judgment) to step two (avoiding premature assimilation of an external personal ontology) - see: [blog post 174](https://saufex.eu/insights/174-Fundamental-questions-regarding-human-ontologies/), students also need instruments to try and overcome defensiveness in communication. In our book ([e-book](https://jumpshare.com/share/l9PdhpCFTOq2KePRFJgP); [pdf](https://interdemocracy.wordpress.com/interdemocracy-english-pdf/)) we propose the element “Think and talk”, based on the book *Thanks for the feedback* by Douglas Stone and Sheila Heen.
 ## Think and talk
 From our book:\
 „The “think and talk” element consists of the facilitator saying three sentences, which the group of adolescents repeat one by one. The first sentence is: “I sometimes make mistakes”. The second sentence is: “Sometimes my motivation is egoistic”. The third sentence is: “I am part of the problem”.\
