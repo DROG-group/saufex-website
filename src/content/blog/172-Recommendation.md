@@ -4,7 +4,7 @@ slug: "172-Recommendation"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-06"
 updated: "2027-01-06"
-description: "A Saufex recommendation based on the blog posts."
+description: "Enhance societal resilience through all-of-society participation by combining decentralization and democratization, and by formalizing the institutional duties of responsiveness and interpretative restraint."
 draft: true
 ---
 Enhancing societal resilience should be the guiding objective of all-of-society participation in decision-making regarding information manipulation. This requires the implementation of two complementary forms of participation:
