@@ -7,10 +7,15 @@ updated: "2027-01-06"
 description: "A Saufex recommendation based on the blog posts."
 draft: true
 ---
-## Enhance societal resilience through all-of-society participation and institutional ethics
-Enhancing societal resilience needs to be the focus for all-of-society participation in decision-making regarding information manipulation. Concretely this means decentralization - including the participation of independent non-governmental experts. And it means democratization through meaningful involvement of the general public. These two dimensions are complementary: decentralization preserves independent sources of knowledge and perspective outside government institutions, while democratization ensures that citizens' perspectives and situated knowledge can become consequential for collective decision-making.\
-To maximize impact while enhancing societal resilience, institutions must adhere to a dual ethical standard:
--	The duty of responsiveness: Institutions must provide substantive, high-quality answers to public contributions. Failing to respond or relying on tokenism drains citizens' "resilience batteries," risking to stimulate learned helplessness, alienation, and nihilism - vulnerabilities that information manipulation campaigns aim to exploit. 
--	The duty of restraint: Because public participation is often aggregated rather than direct, institutions must resist the temptation to prematurely assimilate fragile human experiences into rigid administrative data points. They must carry the ethical burden of interpretation without totalizing the voices that are represented. 
-## In summary
-Societal resilience is enhanced when participatory processes protect participants' autonomy, belonging, and achievement and institutions accept the full ethical weight of substantive, ethical listening and responding.
+(172) Recommendation
+Enhancing societal resilience should be the guiding objective of all-of-society participation in decision-making regarding information manipulation. This requires the implementation of two complementary forms of participation:
+- **Decentralization**, including the involvement of independent non-governmental experts, ensures that knowledge and perspectives originating outside government institutions contribute to decision-making. It preserves the independence and diversity of the knowledge and perspectives informing institutional decisions.
+- **Democratization** ensures that the perspectives and situated knowledge of the general public also become consequential in decision-making. It gives citizens meaningful influence over decisions that affect them.
+
+Neither form of participation is sufficient on its own. Their combination makes it possible to strengthen societal resilience while preserving both independent sources of knowledge and meaningful public influence.\
+The contribution of participation to societal resilience also depends on how institutions receive, interpret, and respond to public contributions. Institutions must therefore adhere to a dual ethical standard:
+- **The duty of responsiveness**: Institutions must provide substantive, high-quality responses to public contributions. When participation produces no meaningful response, or merely creates the appearance of influence, it amounts to tokenism and undermines societal resilience.
+- **The duty of restraint**: Institutions must resist prematurely assimilating the experiences and perspectives expressed through participation into existing administrative categories or simplified representations. Since public contributions are often mediated and aggregated, institutions bear an ethical responsibility to interpret them without reducing the experiences they convey to the categories or representations through which they are made visible.
+
+## Recommendation
+**Enhance societal resilience through all-of-society participation by combining decentralization and democratization, and by formalizing the institutional duties of responsiveness and interpretative restraint.**
