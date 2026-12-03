@@ -2,8 +2,8 @@
 title: "(166) Institutional self-maintenance and self-correction"
 slug: "166-Institutional-self-maintenance-and-self-correction"
 author: "Onno Hansen-Staszyński"
-date: "2026-12-23"
-updated: "2026-12-23"
+date: "2026-12-21"
+updated: "2026-12-21"
 description: "Connecting institutional and individual autopoiesis."
 draft: true
 ---
