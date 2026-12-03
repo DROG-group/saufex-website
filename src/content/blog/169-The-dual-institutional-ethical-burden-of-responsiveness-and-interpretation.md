@@ -2,8 +2,8 @@
 title: "(169) The dual institutional ethical burden of responsiveness and interpretation"
 slug: "169-The-dual-institutional-ethical-burden-of-responsiveness-and-interpretation"
 author: "Onno Hansen-Staszyński"
-date: "2026-12-30"
-updated: "2026-12-30"
+date: "2026-12-28"
+updated: "2026-12-28"
 description: "Institutions involving citizen voices have to accept specific responsibilities."
 draft: true
 ---
