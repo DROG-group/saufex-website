@@ -7,7 +7,6 @@ updated: "2027-01-06"
 description: "A Saufex recommendation based on the blog posts."
 draft: true
 ---
-(172) Recommendation
 Enhancing societal resilience should be the guiding objective of all-of-society participation in decision-making regarding information manipulation. This requires the implementation of two complementary forms of participation:
 - **Decentralization**, including the involvement of independent non-governmental experts, ensures that knowledge and perspectives originating outside government institutions contribute to decision-making. It preserves the independence and diversity of the knowledge and perspectives informing institutional decisions.
 - **Democratization** ensures that the perspectives and situated knowledge of the general public also become consequential in decision-making. It gives citizens meaningful influence over decisions that affect them.
