@@ -2,8 +2,8 @@
 title: "(172) Recommendation"
 slug: "172-Recommendation"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-06"
-updated: "2027-01-06"
+date: "2027-01-04"
+updated: "2027-01-04"
 description: "Enhance societal resilience through all-of-society participation by combining decentralization and democratization, and by formalizing the institutional duties of responsiveness and interpretative restraint."
 draft: true
 ---
