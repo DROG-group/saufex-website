@@ -2,8 +2,8 @@
 title: "(167) Designing for self-correction: From theory to practice"
 slug: "167-Designing-for-self-correction-From-theory-to-practice"
 author: "Onno Hansen-Staszyński"
-date: "2026-12-25"
-updated: "2026-12-25"
+date: "2026-12-23"
+updated: "2026-12-23"
 description: "The missing piece: procedures for institutional responsiveness."
 draft: true
 ---
