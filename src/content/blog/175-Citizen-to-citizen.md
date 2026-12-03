@@ -1,6 +1,6 @@
 ---
-title: "(174) Citizen-to-citizen"
-slug: "174-Citizen-to-citizen"
+title: "(175) Citizen-to-citizen"
+slug: "175-Citizen-to-citizen"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-13"
 updated: "2027-01-13"
