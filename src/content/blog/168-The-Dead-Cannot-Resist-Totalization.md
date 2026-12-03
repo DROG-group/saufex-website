@@ -2,8 +2,8 @@
 title: "(168) The dead cannot resist totalization"
 slug: "168-The-dead-cannot-resist-totalization"
 author: "Onno Hansen-Staszyński"
-date: "2026-12-28"
-updated: "2026-12-28"
+date: "2026-12-25"
+updated: "2026-12-25"
 description: "The difference between an experience and meeting a personal ontology."
 draft: true
 ---
