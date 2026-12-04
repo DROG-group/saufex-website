@@ -142,7 +142,7 @@ The system should not claim that its underlying model has learned or changed per
 Where appropriate, the interaction record should identify the initial interpretation, the challenge, the decisive evidence, and the reason for the outcome. In high-stakes settings, this record may support institutional review, provided that privacy and retention requirements are respected.
 ### A. Reference architecture
 The six stages can be implemented through the following functional components:
-| ** Component ** | ** Function **| ** Output **|
+| **Component** | **Function**| **Output**|
 | ------------- | ------------- | ------------- |
 | Interpretation| Establish the initial task representation| Provisional interpretation|
 | Challenge detection| Identify consequential disagreement| Challenge classification|
