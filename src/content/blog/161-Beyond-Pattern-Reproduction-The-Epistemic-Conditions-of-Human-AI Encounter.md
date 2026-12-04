@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-04"
 updated: "2026-12-04"
 description: "A full paper based on earlier blog posts."
-draft: true
+draft: false
 ---
 ## Introduction
 The following paper is based on earlier blog posts, most notably [blog post 157](https://saufex.eu/insights/157-An-AI-epistemology-of-human-encounter/). While blog post 157 is a condensed statement of orienting principles for an AI epistemology of human encounter, this paper presents the full argument, qualifications, and a constructive proposal.
