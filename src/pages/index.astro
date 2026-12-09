@@ -253,7 +253,7 @@ const coverage = [...latestNews, ...latestPress].sort(byDateDesc);
       <div class="container">
         <div class="spotlight__inner">
           <div class="spotlight__image">
-            <img src={spotlight.image} alt="" loading="lazy">
+            <img src={spotlight.image} alt={spotlight.type === 'book' ? `Cover of ${spotlight.title}` : ''} loading="lazy">
           </div>
           <div class="spotlight__content">
             <span class="spotlight__label">{spotlight.type === 'book' ? 'New Publication' : spotlight.type === 'tool' ? 'New Tool' : spotlight.type === 'report' ? 'Policy Brief' : 'Announcement'}</span>

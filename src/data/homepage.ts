@@ -5,7 +5,7 @@ export const spotlight = {
   type: 'book' as const,
   title: 'Countering Foreign Information Manipulation and Interference in Europe',
   description: 'A new open-access volume edited by Agnieszka K. Cianciara and Agnieszka Legucka — strategies, capabilities and resilience for countering FIMI across Europe.',
-  image: '/images/saufex-overview.svg',
+  image: '/images/countering-fimi-book-cover.png',
   cta: { text: 'Read the book (open access)', url: 'https://www.routledge.com/Countering-Foreign-Information-Manipulation-and-Interference-in-Europe-Strategies-Capabilities-and-Resilience/Cianciara-Legucka/p/book/9781041374534' }
 };
 
