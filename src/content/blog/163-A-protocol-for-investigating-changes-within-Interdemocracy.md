@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-11"
 updated: "2026-12-11"
 description: "How to establish indications of change and correction."
-draft: true
+draft: false
 ---
  ## The protocol
 Interdemocracy brings together different personal ontologies through a process of independent answering, listening, encountering recommendations, and reflecting. But how can we investigate whether this process is followed by change, and whether any such change constitutes correction?\
