@@ -2,8 +2,8 @@
 title: "(179) Youth Resilience Councils"
 slug: "179-Youth-Resilience-Councils"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-22"
-updated: "2027-01-22"
+date: "2027-01-18"
+updated: "2027-01-18"
 description: "A mechanism to represent and check representation."
 draft: true
 ---
