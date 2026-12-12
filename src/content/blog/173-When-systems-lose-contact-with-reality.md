@@ -2,8 +2,8 @@
 title: "(173) When systems lose contact with reality"
 slug: "173-When-systems-lose-contact-with-reality"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-06"
-updated: "2025-01-06"
+date: "2027-01-04"
+updated: "2025-01-04"
 description: "An insight from LLMs interacting in closed loops."
 draft: true
 ---
