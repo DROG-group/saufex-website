@@ -2,8 +2,8 @@
 title: "(178) Think and talk"
 slug: "178-Think-and-talk"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-20"
-updated: "2027-01-20"
+date: "2027-01-15"
+updated: "2027-01-15"
 description: "A fourth mechanism to understand external ontologies beyond listening without immediate reaction or judgment."
 draft: true
 ---
