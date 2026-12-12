@@ -2,8 +2,8 @@
 title: "(177) Vox pop"
 slug: "177-Vox-pop"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-18"
-updated: "2027-01-18"
+date: "2027-01-13"
+updated: "2027-01-13"
 description: "A third mechanism to understand external ontologies beyond listening without immediate reaction or judgment."
 draft: true
 ---
