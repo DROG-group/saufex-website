@@ -2,8 +2,8 @@
 title: "(164) Interdemocracy and normative values"
 slug: "164-Interdemocracy-and-normative-values"
 author: "Onno Hansen-Staszyński"
-date: "2026-12-16"
-updated: "2026-12-16"
+date: "2026-12-14"
+updated: "2026-12-14"
 description: "Extending Interdemocracy toward the normative and educational capacities needed to involve people beyond mainstream without sacrificing their autonomy or their potential contribution."
 draft: true
 ---
