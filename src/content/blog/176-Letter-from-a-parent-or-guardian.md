@@ -2,8 +2,8 @@
 title: "(176) Letter from a parent or guardian"
 slug: "176-Letter-from-a-parent-or-guardian"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-15"
-updated: "2027-01-15"
+date: "2027-01-11"
+updated: "2027-01-11"
 description: "A second mechanism to understand external ontologies beyond listening without immediate reaction or judgment."
 draft: true
 ---
