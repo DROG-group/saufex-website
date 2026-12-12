@@ -2,8 +2,8 @@
 title: "(175) Citizen-to-citizen"
 slug: "175-Citizen-to-citizen"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-13"
-updated: "2027-01-13"
+date: "2027-01-08"
+updated: "2027-01-08"
 description: "Understanding external ontologies beyond listening without immediate reaction or judgment."
 draft: true
 ---
