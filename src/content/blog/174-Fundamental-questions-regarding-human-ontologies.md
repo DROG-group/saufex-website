@@ -2,8 +2,8 @@
 title: "(174) Fundamental questions regarding human ontologies"
 slug: "174-Fundamental-questions-regarding-human-ontologies"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-08"
-updated: "2027-01-08"
+date: "2027-01-06"
+updated: "2027-01-06"
 description: "Understanding ontologies made concrete."
 draft: true
 ---
