@@ -4,7 +4,7 @@ slug: "165-Explicit-and-implicit-links-between-concepts-in-the-blog"
 author: "Onno Hansen-Staszyński"
 date: "2026-12-16"
 updated: "2026-12-16"
-description: "Connecting structure of psychosocial integration and a structure of personal self-constitution and self-correction."
+description: "Connecting the structures of psychosocial integration and personal ontology."
 draft: true
 ---
 ## Introduction
