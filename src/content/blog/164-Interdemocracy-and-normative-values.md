@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-14"
 updated: "2026-12-14"
 description: "Extending Interdemocracy toward the normative and educational capacities needed to involve people beyond mainstream without sacrificing their autonomy or their potential contribution."
-draft: true
+draft: false
 ---
 ## Normative values
 Solidarity is an appropriate guiding value for those oriented toward mutual exchange: the capacity to give and receive competently while upholding mutual dignity.\
