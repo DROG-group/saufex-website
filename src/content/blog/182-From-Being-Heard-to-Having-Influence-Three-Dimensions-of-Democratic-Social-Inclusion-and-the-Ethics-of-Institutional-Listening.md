@@ -75,7 +75,7 @@ The pilot created structured opportunities for student expression and establishe
 These findings do not invalidate the participation process. They identify the separate responsibilities that arise at each level. The central argument is that institutional inclusion cannot be treated as an optional final addition to an otherwise successful participatory exercise. When institutions invite young people to contribute to decisions affecting them, they assume a responsibility to account for what happens to those contributions.\
 Listening does not require agreement. It requires attention, consideration, explanation and accountability. Democratic participation becomes institutionally meaningful not when institutions necessarily do what participants recommend, but when participants can establish that their perspectives have genuinely entered the process through which decisions are made.\
 Institutional listening is therefore not simply a technique for improving participation or strengthening institutional legitimacy. It is an ethical obligation towards those whose perspectives institutions have invited into their decision-making environment.\
-** References and primary material**
+**References and primary material**
 - Hansen-Staszyński, O. (2024-2026) Blog posts on Interdemocracy, leeway, curiosity, ma, democratic resilience and institutional reality contact. Saufex.
 - Hansen-Staszyński, O. (2026). Ewaluacja pilotażu programu edukacyjnego „Interdemokracja” – laboratorium komunikacji i partycypacji. Saufex.
 - Hansen-Staszyński, O. & Staszyńska-Hansen, B. (2025) Interdemocracy. How to communicate with adolescents, including those who may unintentionally endorse and share misguided opinions and beliefs. Fundacja Citizen Project.
