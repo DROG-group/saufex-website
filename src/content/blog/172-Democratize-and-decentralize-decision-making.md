@@ -1,9 +1,9 @@
 ---
-title: "(184) Democratize and decentralize decision-making"
-slug: "184-Democratize-and-decentralize-decision-making"
+title: "(172) Recommendation"
+slug: "172-Recommendation"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-29"
-updated: "2027-01-29"
+date: "2027-01-01"
+updated: "2027-01-01"
 description: "The why and the how."
 draft: true
 ---
