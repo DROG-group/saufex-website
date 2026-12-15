@@ -1,9 +1,9 @@
 ---
-title: "(182) From Being Heard to Having Influence: Three Dimensions of Democratic Social Inclusion and the Ethics of Institutional Listening"
-slug: "182-From-Being-Heard-to-Having-Influence-Three-Dimensions-of-Democratic-Social-Inclusion-and-the-Ethics-of-Institutional-Listening"
+title: "(181) From Being Heard to Having Influence: Three Dimensions of Democratic Social Inclusion and the Ethics of Institutional Listening"
+slug: "181-From-Being-Heard-to-Having-Influence-Three-Dimensions-of-Democratic-Social-Inclusion-and-the-Ethics-of-Institutional-Listening"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-25"
-updated: "2027-01-25"
+date: "2027-01-22"
+updated: "2027-01-22"
 description: "A brief description of the post (shown in blog listing)."
 draft: true
 ---
