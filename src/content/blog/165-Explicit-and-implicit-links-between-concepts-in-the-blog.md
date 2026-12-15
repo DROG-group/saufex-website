@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-16"
 updated: "2026-12-16"
 description: "Connecting the structures of psychosocial integration and personal ontology."
-draft: true
+draft: false
 ---
 ## Introduction
 As the more recent blog posts have increasingly focused on implications and consequences rather than on concept development, it seems appropriate to distil the underlying explicit and implicit structure that connects the various concepts. The result might look as follows.
