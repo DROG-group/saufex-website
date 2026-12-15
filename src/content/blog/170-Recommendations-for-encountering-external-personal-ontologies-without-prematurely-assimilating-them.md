@@ -8,7 +8,7 @@ description: "Fourteen stages of listening, reflecting, and evaluating."
 draft: true
 ---
 ## I. Recognising and suspending your own starting point
-1. Recognise your own starting point. You inevitably approach another perspective through your existing personal ontology. Be aware that it shapes what you notice, consider relevant and initially find difficult to understand. Do not assume that it provides the appropriate framework for understanding the Other.\
+1. Recognise your own starting point. You inevitably approach another perspective through your existing personal ontology. Be aware that it shapes what you notice, consider relevant and initially find difficult to understand. Do not assume that it provides the appropriate framework for understanding the Other.
 2. Withhold premature evaluation. Resist immediately accepting, rejecting, correcting or judging the other perspective. Allow sufficient time to investigate what you do not yet understand. The purpose is not to suspend judgment indefinitely, but to make more responsible judgment possible. What counts as sufficient understanding depends on the purpose of the encounter and the consequences of the assessment.
 
 ## II. Investigating the external ontology
