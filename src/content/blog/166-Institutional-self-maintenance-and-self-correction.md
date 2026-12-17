@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-18"
 updated: "2026-12-18"
 description: "Connecting institutional and individual autopoiesis."
-draft: true
+draft: false
 ---
 ## Introduction
 The concepts developed in the preceding blog posts also apply to institutions. The following synthesis examines how institutional self-maintenance and self-correction relate to institutional resilience, how different forms of knowledge contribute to correction, and why institutional responsiveness matters both for effective action and for the people affected by it.
