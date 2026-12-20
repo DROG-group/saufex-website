@@ -18,8 +18,8 @@ draft: true
 6. Account for the conditions of articulation and access. Recognise that what you can reconstruct depends on the opportunities, means, and safety available to the other person to express their perspective, as well as on your access to relevant information. Emotional investment, identity commitments, and practical interests can influence both the willingness and ability to articulate a perspective and your own capacity to receive it. A person's ontology may be more readily observable through behavioural patterns, choices, and narratives than through explicit explanations. Do not automatically interpret silence, incomplete articulation or inaccessible information as incoherence or unwillingness.
 
 ## III. Reconstructing the external ontology
-7. Construct a provisional model without claiming completeness. Organise the concepts, relationships and considerations you have identified into a provisional reconstruction of the other perspective. In doing so, distinguish between:
-- Elements directly supported by the person's expressions, examples and actions.
+7. Construct a provisional model without claiming completeness. Organise the concepts, relationships, and considerations you have identified into a provisional reconstruction of the other perspective. In doing so, distinguish between:
+- Elements directly supported by the person's expressions, examples, and actions.
 - Relationships and connections you infer to make sense of those elements.
 - Matters that remain uncertain, ambiguous or unavailable.
 
