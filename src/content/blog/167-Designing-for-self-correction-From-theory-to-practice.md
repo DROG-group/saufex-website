@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-21"
 updated: "2026-12-21"
 description: "The missing piece: procedures for institutional responsiveness."
-draft: true
+draft: false
 ---
 ## Introduction
 Interdemocracy seeks to strengthen the capacity for self-correction without prescribing what people or institutions should discover or conclude. Its practical interventions create opportunities for individuals to encounter perspectives that challenge their existing understanding and for institutions to learn from knowledge and experiences they might otherwise overlook. But creating these opportunities does not guarantee that they will lead to self-correction. Individuals must decide what to make of their experiences, while institutions must take responsibility for how they consider and respond to the contributions they receive. The challenge is therefore not only to design interventions that preserve the autonomy of the self-correction process, but also to ensure that institutions accept their ethical responsibility for what happens after individuals have contributed.
