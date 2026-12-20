@@ -8,12 +8,12 @@ description: "Enhance societal resilience in decision-making on information mani
 draft: true
 ---
 ## Introduction
-Enhancing societal resilience should be the guiding objective of all-of-society participation in decision-making regarding information manipulation. This requires the implementation of two complementary forms of participation: decentralization, involving independent sources of knowledge and judgment, and democratization, involving the general public. Neither form of participation is sufficient on its own.
+Enhancing societal resilience should be the guiding objective of whole-of-society approach to decision-making regarding manipulated information. This requires the implementation of two complementary forms of participation: decentralization, involving independent sources of knowledge and judgment, and democratization, involving the general public. Neither form of participation is sufficient on its own.
 ## Decentralization
 Decentralization preserves independent sources of knowledge and judgment:
-- Strengthens societal resilience through the enhanced autonomy, recognition, and capacity for reciprocal self-correction of independent experts. 
+- Strengthens societal resilience through enhanced autonomy, recognition, and capacity for reciprocal self-correction of independent experts. 
 - Expands the range and diversity of available knowledge, evidence, expertise, and interpretations, strengthening collective cognitive capacity through independently developed perspectives. 
-- Prevents the concentration of epistemic authority and reduces institutional blind spots and self-confirming interpretations by preserving independent sources capable of challenging established assumptions, methods, and conclusions.
+- Prevents the concentration of epistemic authority and reduces institutional blind spots and self-confirming interpretations by preserving independent sources capable of challenging and co rrecting established assumptions, methods, and conclusions.
 ## Democratization
 Democratization makes perspectives beyond established institutional structures consequential for collective decision-making:
 - Strengthens societal resilience through greater citizen autonomy, belonging, achievement, and capacity for reciprocal self-correction. 
