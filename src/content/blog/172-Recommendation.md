@@ -16,7 +16,7 @@ Decentralization preserves independent sources of knowledge and judgment:
 - Prevents the concentration of epistemic authority and reduces institutional blind spots and self-confirming interpretations by preserving independent sources capable of challenging and co rrecting established assumptions, methods, and conclusions.
 ## Democratization
 Democratization makes perspectives beyond established institutional structures consequential for collective decision-making:
-- Strengthens societal resilience through greater citizen autonomy, belonging, achievement, and capacity for reciprocal self-correction. 
+- Strengthens societal resilience through enhanced experienced autonomy, belonging, achievement, and capacity for reciprocal self-correction by citizens. 
 - Makes situated knowledge, lived experiences, and interpretations from beyond established institutional structures consequential for collective decision-making, strengthening institutional capacity for self-correction. 
 - Improves the responsiveness and practical adequacy of decisions by requiring institutions to account for the perspectives of those affected, helping to identify, address, and overcome potential implementation difficulties. 
 - Develops the capacity of participants and representatives to understand and preserve differences between perspectives, including minority positions and views that do not fit an emerging consensus.
