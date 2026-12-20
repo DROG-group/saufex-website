@@ -11,7 +11,7 @@ draft: true
 Enhancing societal resilience should be the guiding objective of whole-of-society approach to decision-making regarding manipulated information. This requires the implementation of two complementary forms of participation: decentralization, involving independent sources of knowledge and judgment, and democratization, involving the general public. Neither form of participation is sufficient on its own.
 ## Decentralization
 Decentralization preserves independent sources of knowledge and judgment:
-- Strengthens societal resilience through enhanced autonomy, recognition, and capacity for reciprocal self-correction of independent experts. 
+- Strengthens societal resilience through enhancing independent experts' levels of experienced autonomy, and achievement. 
 - Expands the range and diversity of available knowledge, evidence, expertise, and interpretations, strengthening collective cognitive capacity through independently developed perspectives. 
 - Prevents the concentration of epistemic authority and reduces institutional blind spots and self-confirming interpretations by preserving independent sources capable of challenging and co rrecting established assumptions, methods, and conclusions.
 ## Democratization
