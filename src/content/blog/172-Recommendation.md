@@ -4,7 +4,7 @@ slug: "172-Recommendation"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-01"
 updated: "2027-01-01"
-description: "Enhance societal resilience in decision-making on information manipulation through complementary forms of decentralization and democratization. Safeguard the independence and diversity of knowledge and judgment, make citizens’ perspectives consequential, and ensure that all participating institutions uphold the duties of responsiveness and interpretative restraint."
+description: "Enhance societal resilience in decision-making on information manipulation through complementary forms of decentralization and democratization. Safeguard the independence and diversity of knowledge and judgment, make independent experts' and citizens’ perspectives consequential, and ensure that all participating institutions uphold the duties of responsiveness and interpretative restraint."
 draft: true
 ---
 ## Introduction
