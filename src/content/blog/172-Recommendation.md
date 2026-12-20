@@ -23,7 +23,7 @@ Democratization makes perspectives beyond established institutional structures c
 ## Dual outputs
 The contribution of participation in decision-making to societal resilience depends on governmental institutions’ ability to strengthen participants’ experiences of autonomy, belonging, achievement and safety, while improving the quality of the decisions themselves. This has consequences for the way governmental institutions organize, receive, interpret, and respond to public contributions. To pursue these two complementary outputs, all institutions participating in the decision-making ecosystem must adhere to a dual ethical standard: the duty of responsiveness towards public contributions and the duty of interpretative restraint when encountering and representing perspectives that differ from established institutional understandings.
 ## Guidelines for decentralization
-- Safeguard the diversity and independence of perspectives, including different disciplines, approaches and interpretations, against political, economic and epistemic concentration.
+- Safeguard the diversity and independence of perspectives, including different disciplines, approaches and interpretations, against the pressure of political, economic and epistemic centralization.
 - Establish mechanisms for reciprocal scrutiny, exchange, and coordination without subordinating independent perspectives to a single dominant framework.
 - Ensure that independent institutions have the material, organizational, and financial conditions necessary to exercise their functions without undue dependence on the institutions or interests they scrutinize.
 ## Guidelines for democratization
