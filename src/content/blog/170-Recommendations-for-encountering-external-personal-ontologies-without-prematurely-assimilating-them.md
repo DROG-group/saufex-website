@@ -24,6 +24,7 @@ draft: true
 - Matters that remain uncertain, ambiguous or unavailable.
 
 Treat the reconstruction as provisional and open to correction. Where possible, check it against the other person's understanding of what you have described. Their recognition is useful evidence of fidelity, but does not establish the perspective's coherence or correctness.\
+
 8. Recognise the limits of reconstruction. Do not assume that every perspective forms a coherent or stable ontology, or that its author is willing or able to articulate one. Where contradictions remain unresolved, clarification repeatedly fails or further questioning produces no meaningful progress, acknowledge the limits of what can be reconstructed. Do not invent coherence or attribute motives without evidence. Recognise that further reconstruction may have diminishing value, particularly where emotional or motivational investment makes clarification difficult.
 
 ## IV. Critically assessing the external ontology
