@@ -37,7 +37,7 @@ Treat the reconstruction as provisional and open to correction. Where possible, 
 - Correspondence with your own knowledge and experience: How does it relate to your current and historical knowledge of the world, your experiences and your understanding of your own inner state? Where does it correspond, challenge or contradict what you know?
 
 These criteria are complementary, but their relative importance depends on the domain and the consequences of acting on the ontology. Empirical adequacy and pragmatic consequences, for example, deserve particular weight when decisions affect other people.\
-The criteria should prompt investigation, not determine the verdict automatically. Correspondence with your own ontology does not prove validity, just as discrepancy does not prove invalidity. The assessment must remain open to the possibility that the encounter exposes limitations in your own perspective.\
+The criteria should prompt investigation, not determine the verdict automatically. Correspondence with your own ontology does not prove validity, just as discrepancy does not prove invalidity. The assessment must remain open to the possibility that the encounter exposes limitations in your own perspective.
 
 11. Distinguish understanding from agreement. Understanding how another perspective is organised does not require accepting its claims, values or conclusions. Equally, disagreement does not demonstrate that you have understood it. You can recognise the internal logic of a perspective while critically rejecting its assumptions, claims or consequences.
 
