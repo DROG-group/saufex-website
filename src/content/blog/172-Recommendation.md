@@ -13,7 +13,7 @@ Enhancing societal resilience should be the guiding objective of whole-of-societ
 Decentralization preserves independent sources of knowledge and judgment:
 - Strengthens societal resilience through enhancing independent experts' levels of experienced autonomy, and achievement. 
 - Expands the range and diversity of available knowledge, evidence, expertise, and interpretations, strengthening collective cognitive capacity through independently developed perspectives. 
-- Prevents the concentration of epistemic authority and reduces institutional blind spots and self-confirming interpretations by preserving independent sources capable of challenging and co rrecting established assumptions, methods, and conclusions.
+- Prevents the concentration of epistemic authority and reduces institutional blind spots and self-confirming interpretations by preserving independent sources capable of challenging and correcting established assumptions, methods, and conclusions.
 ## Democratization
 Democratization makes perspectives beyond established institutional structures consequential for collective decision-making:
 - Strengthens societal resilience through enhancing citizens' levels of experienced autonomy, and achievement. 
