@@ -8,7 +8,7 @@ description: "Understanding ontologies made concrete."
 draft: true
 ---
 ## Introduction
-Since 2011 Beata-Staszyńska-Hansen and I ask students to ask the following questions to support them in understanding personal ontologies.
+Since 2011 Beata-Staszyńska-Hansen and I encourage students to ask the following questions to support their understanding of personal ontologies.
 ## Two fundamental questions to understand one's personal ontology
 - **Who am I until now?** *Who am I, as constituted by my experiences and the concepts through which I understand myself so far?*
 - **What does X mean to me?** *How do I construct meaning from what I encounter, through the concepts I select and the relationships I establish between them?*
