@@ -4,7 +4,7 @@ slug: "172-Recommendation"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-01"
 updated: "2027-01-01"
-description: "Enhance societal resilience in decision-making on manipulated information through complementary forms of decentralized and democratized participation. Ensure that all participating institutions uphold the duties of responsiveness and interpretative restraint."
+description: "Enhance societal resilience through decision-making on manipulated information by means of decentralized and democratized participation. Ensure that all institutions uphold the ethical duties of responsiveness and interpretative restraint."
 draft: true
 ---
 ## Introduction
@@ -34,4 +34,4 @@ The contribution of participation in decision-making to societal resilience depe
 - Allow decisions to be reached without requiring consensus or giving participants a veto. Preserve significant dissent in the decision record and explain which recommendations or perspectives have been accepted, modified, or rejected, why, and with what consequences.
 - Provide substantive responses to public contributions and recommendations. Make explicit how they have informed, challenged or failed to change institutional decisions. Where recommendations are not adopted, explain the reasons and the considerations underlying the decision. Distinguish between acknowledging that contributions have been received and demonstrating that they have been considered.
 ## Recommendation
-**Enhance societal resilience in decision-making on manipulated information through complementary forms of decentralized and democratized participation. Ensure that all participating institutions uphold the duties of responsiveness and interpretative restraint.**
+**nhance societal resilience through decision-making on manipulated information by means of decentralized and democratized participation. Ensure that all institutions uphold the ethical duties of responsiveness and interpretative restraint.**
