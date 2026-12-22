@@ -55,7 +55,7 @@ The need for self-correction establishes the need for access to sources of diffe
 The possibility of self-correction consequently depends not only on encountering new experiences, but also on preserving access to other people as autonomous sources of ontologies.
 
 **8. Leeway and ma**\
-Access to otherness does not automatically create an opportunity for self-correction. Experiences and other people's perspectives can be prematurely assimilated into one's existing ontology through immediate judgment, reaction, acceptance, rejection, persuasion or conformity. In such cases, the encounter may reinforce auto-preservation rather than provide an opportunity for auto-correction.\
+Access to otherness does not automatically create an opportunity for self-correction. Experiences and other people's perspectives can be prematurely assimilated into one's existing ontology through immediate judgment, reaction, acceptance, rejection, persuasion or conformity. In such cases, the encounter may reinforce self-preservation rather than provide an opportunity for self-correction.
 - Leeway is the capacity to accept difference without premature assimilation, long enough to engage critical thinking rather than automatically accepting or rejecting it.
 - Ma is the dynamic interval in which another relational organisation can be encountered without being immediately evaluated or assimilated.
 
