@@ -1,9 +1,9 @@
 ---
-title: "(185) Epilogue"
-slug: "185-Epilogue"
+title: "(184) Epilogue"
+slug: "184-Epilogue"
 author: "Onno Hansen-Staszyński"
-date: "2027-01-31"
-updated: "2027-01-31"
+date: "2027-01-29"
+updated: "2027-01-29"
 description: "Identifying what remains possible and what remains to be done."
 draft: true
 ---
