@@ -41,9 +41,9 @@ Human beings seek to maintain and reproduce themselves as functioning, meaningfu
 - Auto-preservation: maintaining the organisation that enables continued existence.
 - Auto-correction: revising that organisation when its existing configuration becomes inadequate.
 
-Survival depends on finding strategies that combine auto-preservation and auto-correction. Self-preservation without self-correction risks maintaining an organisation that can no longer respond adequately to its environment. Self-correction without sufficient self-preservation risks undermining the continuity needed for further development.\
+Survival depends on finding strategies that combine auto-preservation and auto-correction. Self-preservation without self-correction risks maintaining an organisation that can not respond adequately to its environment. Self-correction without sufficient self-preservation risks undermining the continuity needed for autonomy.\
 Autopoiesis therefore concerns the ongoing relationship between maintaining oneself and correcting oneself.\
-One condition that enhances individual survival is psychosocial integration. It supports individual resilience by strengthening the capacity to cope with challenges, maintain relationships, exercise agency and continue developing. Psychosocial integration can be understood as a resilience battery: it supports the capacity to sustain the balance between auto-preservation and auto-correction.\
+One condition that enhances individual survival is psychosocial integration - high levels of experienced autonomy, belonging, and achievement. It supports individual resilience by strengthening the capacity to cope with challenges, maintain relationships, exercise agency, and continue developing. Psychosocial integration can be understood as a resilience battery: it supports the capacity to sustain the balance between auto-preservation and auto-correction.\
 However, because a personal ontology cannot fully establish its own limitations, it cannot fully correct itself from within. Continued self-correction depends on new experiences and access to what exceeds one's existing understanding.
 ## III. The conditions of encounter
 **7. Otherness and the Other**\
