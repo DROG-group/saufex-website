@@ -42,8 +42,8 @@ External sources do not guarantee improvement. They provide the conditions and o
 Resilience is the capacity to develop and apply strategies that enable survival in response to the demands and challenges of the environment.\
 The levels of experienced fulfilment of the three basic human needs - autonomy, belonging, and achievement - shape an individual's resilience. Their combined fulfilment constitutes psychosocial integration.\
 Maintaining survival involves two interdependent processes:
-- Auto-preservation: maintaining the organisation that enables continued existence.
-- Auto-correction: revising that organisation when its existing configuration becomes inadequate.
+- Self-preservation: maintaining the organisation that enables continued existence.
+- Self-correction: revising that organisation when its existing configuration becomes inadequate.
 
 The relationship between psychosocial integration, resilience, and survival generates self-reinforcing dynamics. High levels of psychosocial integration strengthen resilience, increasing the capacity to develop and apply effective survival strategies and thereby enhancing the chances of survival. Successful adaptation and survival can, in turn, reinforce psychosocial integration.\
 Conversely, low levels of psychosocial integration, or psychosocial dislocation, can diminish resilience, reducing the capacity to develop and apply effective survival strategies and thereby diminishing the chances of survival. This may further undermine psychosocial integration, reinforcing the negative dynamic. Such negative dynamics can reach a point at which existing strategies no longer adequately support survival. Sustaining survival may then require radical auto-correction: a fundamental reorganisation of personal ontology. The capacity to undertake such correction depends, among other things, on access to external experiences and alternative personal ontologies.\
