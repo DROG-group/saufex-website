@@ -35,7 +35,7 @@ Autonomy includes the capacity to examine, question, and correct one's own under
 **5. Epistemic incompleteness**\
 Since self-correction remains incomplete and does not necessarily improve the capacity of a personal ontology to support survival, it requires access to sources beyond the individual's own ontology.\
 These sources include new experiences and experiences organised through other people's personal ontologies. The latter provide access not merely to different experiences, but also to different selections and relational organisations of concepts. They can therefore make aspects of reality accessible that an individual's own ontology cannot adequately accommodate or recognise.\
-External sources do not guarantee improvement. They provide the conditions and opportunities for individuals to reconsider their existing concepts, relations, and interpretations, and thereby improve the capacity of their personal ontology to support survival
+External sources do not guarantee improvement. They provide the conditions and opportunities for individuals to reconsider their existing concepts, relations, and interpretations, and thereby improve the capacity of their personal ontology to support survival.
 
 **6. Autopoiesis, survival and individual resilience**\
 Human beings seek to maintain and reproduce themselves as functioning, meaningful organisations of reality. This involves two interdependent processes:
