@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-23"
 updated: "2026-12-23"
 description: "The difference between an experience and meeting a personal ontology."
-draft: true
+draft: false
 ---
 ## Introduction
 Recent advances in conversational AI enable systems that simulate the conversational style, personality, and perspectives of deceased individuals - Interactive Personality Constructs of the Dead (IPCDs), as Helena Ward dubbed these in her paper [*Conversational AIs and Mnemonic Distortion*](https://link.springer.com/article/10.1007/s13347-026-01229-8). These systems open new forms of memorialisation, allowing users to revisit interactions and sustain a sense of continued connection.\
