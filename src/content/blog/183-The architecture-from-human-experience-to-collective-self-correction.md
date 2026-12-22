@@ -38,14 +38,15 @@ These sources include new experiences and experiences organised through other pe
 External sources do not guarantee improvement. They provide the conditions and opportunities for individuals to reconsider their existing concepts, relations, and interpretations, and thereby improve the capacity of their personal ontology to support survival.
 
 **6. Autopoiesis, survival and individual resilience**\
-Human beings seek to maintain and reproduce themselves as functioning, meaningful organisations of reality. This involves two interdependent processes:
+Human survival requires the capacity to develop strategies to respond to the demands and challenges of the environment. This capacity is called resilience.\
+The levels of experienced fulfilment of the three basic human needs – autonomy, belonging, and achievement – shape an individual's resilience. Their combined fulfilment constitutes psychosocial integration.\
+Maintaining survival involves two interdependent processes:
 - Auto-preservation: maintaining the organisation that enables continued existence.
 - Auto-correction: revising that organisation when its existing configuration becomes inadequate.
 
-Survival depends on finding strategies that combine auto-preservation and auto-correction. Self-preservation without self-correction risks maintaining an organisation that can not respond adequately to its environment. Self-correction without sufficient self-preservation risks undermining the continuity needed for autonomy.\
-Autopoiesis therefore concerns the ongoing relationship between maintaining oneself and correcting oneself.\
-The key condition that enhances individual survival is psychosocial integration - high levels of experienced autonomy, belonging, and achievement. It supports individual resilience by strengthening the capacity to cope with challenges, maintain relationships, exercise agency, and continue developing. Psychosocial integration can be understood as a resilience battery: it supports the capacity to sustain the balance between auto-preservation and auto-correction.\
-However, because a personal ontology cannot fully establish its own limitations, it cannot fully correct itself from within. Continued self-correction depends on new experiences and access to what exceeds one's existing understanding.
+The relationship between psychosocial integration, resilience, and survival is potentially self-reinforcing. High levels of psychosocial integration strengthen resilience, increasing the capacity to develop effective survival strategies and thereby enhancing the chances of survival. Successful adaptation and survival can, in turn, reinforce psychosocial integration.\
+Conversely, low levels of psychosocial integration or psychosocial dislocation diminish resilience, reducing the capacity to develop effective survival strategies and diminishing the chances of survival. This may further undermine psychosocial integration. Such negative dynamics can reach a point at which existing strategies no longer sustain survival, necessitating radical auto-correction: a fundamental reorganisation of personal ontology.\
+Autopoiesis, as applied here to personal ontology, concerns the ongoing relationship between auto-preservation and auto-correction. Its sustainability depends on maintaining sufficient continuity while remaining capable of correcting the organisation that sustains it.
 ## III. The conditions of encounter
 **7. Otherness and the Other**\
 The need for self-correction establishes the need for access to otherness. Otherness can be encountered through new experiences, but other people have a distinctive epistemic value: each person has organised their experiences into a different relational organisation of concepts.\
