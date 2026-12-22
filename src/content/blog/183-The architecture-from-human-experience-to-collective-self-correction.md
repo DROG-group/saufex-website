@@ -50,23 +50,24 @@ Conversely, low levels of psychosocial integration, or psychosocial dislocation,
 Autopoiesis, as applied here to personal ontology, concerns the ongoing relationship between auto-preservation and auto-correction. Its sustainability depends on maintaining sufficient continuity while remaining capable of correcting the organisation that sustains it.
 ## III. The conditions of encounter
 **7. Otherness and the Other**\
-The need for self-correction establishes the need for access to sources of difference beyond one's own personal ontology. Such difference can be encountered through new experiences and through other personal ontologies. New experiences can provide access to unstructured difference; an Other provides access to already-organised difference. The Other can expose aspects of reality, relations and questions that one's own ontology does not make visible.\
+The need for self-correction establishes the need for access to sources of difference beyond one's own personal ontology. Such difference can be encountered through new experiences and through other personal ontologies. New experiences can provide access to unstructured experiental differences; an Other provides contact with experiences organised through a different relational organisation of concepts. The Other can expose aspects of reality, relations and questions that one's own ontology does not make visible.\
 The possibility of self-correction consequently depends not only on encountering new experiences, but also on preserving access to other people as autonomous sources of ontologies.
 
 **8. Leeway and ma**\
-Access to otherness is not automatic. Experiences and other people's perspectives can be immediately assimilated into one's existing ontology through judgment, reaction, acceptance, rejection, persuasion or conformity thereby only serving auto-preservation and foregoing the option of auto-correction.
+Access to otherness does not automatically create an opportunity for self-correction. Experiences and other people's perspectives can be prematurely assimilated into one's existing ontology through immediate judgment, reaction, acceptance, rejection, persuasion or conformity. In such cases, the encounter may reinforce auto-preservation rather than provide an opportunity for auto-correction.\
 - Leeway is the capacity to accept difference without premature assimilation, long enough to engage critical thinking rather than automatically accepting or rejecting it.
 - Ma is the dynamic interval in which another relational organisation can be encountered without being immediately evaluated or assimilated.
 
-Leeway makes the encounter with the Other possible; ma provides the interval in which difference can remain accessible. Neither guarantees self-correction, but both preserve its possibility.\
+Leeway enables the interval to be sustained; ma provides the space in which difference can remain accessible. Neither guarantees self-correction, but both preserve its possibility.\
 The capacity to exercise leeway and sustain ma is not independent of social and institutional conditions. Power differences can constrain people's ability to articulate their perspectives, withhold premature judgment and have their contributions received.\
-Interdemocratic mechanisms, participation mechanisms, and ethical institutional obligations are intended to eliminate such power differences within the processes they organise, preventing them from predetermining whose perspectives can enter and influence collective consideration.
+Interdemocratic mechanisms, participation mechanisms and ethical institutional obligations are intended to prevent such power differences from predetermining whose perspectives can enter and influence collective consideration.
 
 **9. Responsibility for the Other, belonging and the meeting of ethics and utilitarianism**\
 Recognising the Other as an autonomous source of possible self-correction creates a reason to preserve the Other's capacity to constitute and articulate their own ontology. Responsibility for the Other is thus connected to responsibility for one's own continued self-correction.\
 This provides an autopoietic rationale for preserving the autonomy of others. It does not reduce ethical responsibility to utility, but establishes how responsibility for oneself and responsibility for the Other can meet. Autopoiesis provides the bridge between them.\
 At the same time, the active exercise of leeway by Others, through ma and responsibility for the Other, provides conditions in which the need for belonging can be fulfilled: one can be seen, heard and accepted without being prematurely assimilated.\
 Under the right circumstances, responsibility for oneself and responsibility for the Other meet. This creates possibilities for achievement through the development of one's capacities and the consequences of one's agency in relation to others. Achievement is connected to survival because it concerns the development and exercise of capacities that support continued self-preservation and self-correction.
+
 ## IV. The collective and institutional problem
 **10. Participation, cooperation and societal resilience**\
 The individual problem of self-correction has a collective counterpart. If each person has a necessarily incomplete ontology, collective understanding also depends on preserving access to multiple autonomous perspectives.\
