@@ -11,20 +11,20 @@ draft: true
 **1. Human experience**\
 Experience is the common denominator of human existence. All human beings experience the world and themselves, but they do not have identical experiences.\
 Experience is the basis through which people encounter their environment, themselves, and others. It is also the medium through which they develop their understanding of reality.\
-Since no individual can experience everything, no individual's understanding can encompass everything. This constitutes the necessary incompleteness of personal understanding.
+Since no individual can experience everything, no individual's understanding can encompass everything. This underlies the necessary incompleteness of personal understanding.
 
 **2. Basic human needs**\
-Three basic human needs are autonomy, belonging and achievement.
+Three basic human needs are autonomy, belonging, and achievement.
 - Autonomy: the need to constitute and articulate oneself, rather than merely being constituted by others.
-- Belonging: the need to be seen, heard and accepted by others.
-- Achievement: the need to accomplish something, develop one's capacities and experience the effects of one's agency.
+- Belonging: the need to be seen, heard, and accepted by others.
+- Achievement: the need to accomplish something, develop one's capacities, and experience the effects of one's agency.
 
-These needs are universal, but their meaning and fulfilment are mediated by experience. People experience them differently, partly because their circumstances and personal ontologies differ. They are therefore not simply abstract motivational categories: they are needs encountered and interpreted through lived experience.
+These needs are universal, but their meaning and fulfilment are mediated by experience. People experience them differently, partly because their circumstances and understandings differ.
 
 **3. Personal ontology**\
-Human beings organise their experiences through a distinctive relational organisation of concepts. This personal ontology incorporates experience, prior interpretations, knowledge, expectations, social relations and other elements of a person's understanding of reality.\
-It is necessary for orientation and action. Without such an organisation, experience would not become meaningful in a way that supports purposeful action.\
-Every personal ontology is necessarily limited. No individual experiences everything, possesses every relevant concept or establishes all relevant relations correctly. This is not merely an empirical observation about the amount of information available to individuals. It follows logically from the situated and experiential basis of human understanding: an individual cannot experience everything and therefore cannot establish from within their own ontology that it encompasses everything.
+Human beings organise their experiences through a distinctive relational organisation of concepts. This personal ontology incorporates experience, prior interpretations, knowledge, expectations, social relations, and other elements of a person's understanding of reality.\
+A personal ontology is necessary for orientation and action. Without such an organisation, experience would not become meaningful in a way that supports purposeful action.\
+Every personal ontology is necessarily limited; since no individual experiences everything, and human understanding is situated and experiential, no one develops all concept possible nor establishes all possible relations between these concepts. No individual can establish a personal ontology that encompasses everything.
 ## II. The problem of individual self-correction and survival
 **4. Autonomy**\
 Autonomy is both a basic human need and a capacity: the capacity to constitute and articulate one's own personal ontology. It enables individuals to develop and express their distinctive understanding of reality.\
