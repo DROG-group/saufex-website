@@ -4,7 +4,7 @@ slug: "183-The architecture-from-human-experience-to-collective-self-correction"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-27"
 updated: "2025-01-27"
-description: "A logical reconstruction of the key blog post corpus concepts integrated into an ontology."
+description: "A logical reconstruction of the theoretical backbone of the blog posts."
 draft: true
 ---
 ## I. The human condition
