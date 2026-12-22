@@ -40,7 +40,7 @@ External sources do not guarantee improvement. They provide the conditions and o
 
 **6. Autopoiesis, survival and individual resilience**\
 Resilience is the capacity to develop and apply strategies that enable survival in response to the demands and challenges of the environment.\
-The levels of experienced fulfilment of the three basic human needs—autonomy, belonging, and achievement—shape an individual's resilience. Their combined fulfilment constitutes psychosocial integration.\
+The levels of experienced fulfilment of the three basic human needs - autonomy, belonging, and achievement - shape an individual's resilience. Their combined fulfilment constitutes psychosocial integration.\
 Maintaining survival involves two interdependent processes:
 - Auto-preservation: maintaining the organisation that enables continued existence.
 - Auto-correction: revising that organisation when its existing configuration becomes inadequate.
