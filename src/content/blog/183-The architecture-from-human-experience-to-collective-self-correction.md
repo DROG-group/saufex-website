@@ -10,8 +10,8 @@ draft: true
 ## I. The human condition
 **1. Human experience**\
 Experience is the common denominator of human existence. All human beings experience the world and themselves, but they do not have identical experiences.\
-Experience is the basis through which people encounter their environment, themselves, and others. It is also the medium through which they develop their understanding of reality.\
-Since no individual can experience everything, no individual's understanding can encompass everything. This underlies the necessary incompleteness of personal understanding.
+Experience is the basis through which people encounter their environment, themselves, and others. It is also the primary medium through which they develop and revise their understanding of reality.\
+Since no individual can experience everything, no individual's understanding can encompass everything. Human understanding is therefore necessarily situated and incomplete. Its limitations are not merely the result of insufficient information but also of the particular experiences through which it develops.
 
 **2. Basic human needs**\
 Three basic human needs are autonomy, belonging, and achievement.
@@ -19,17 +19,18 @@ Three basic human needs are autonomy, belonging, and achievement.
 - Belonging: the need to be seen, heard, and accepted by others.
 - Achievement: the need to accomplish something, develop one's capacities, and experience the effects of one's agency.
 
-These needs are universal, but their meaning and fulfilment are mediated by experience. People experience them differently, partly because their circumstances and understandings differ.
+These needs are universal, but their meaning and fulfilment are mediated by experience. People experience and interpret them differently because their experiences, circumstances, and understandings differ.
 
 **3. Personal ontology**\
-Human beings organise their experiences through a distinctive relational organisation of selected relevant concepts. This personal ontology incorporates experience, prior interpretations, knowledge, expectations, social relations, and other elements of a person's understanding of reality.\
-Personal ontologies are updated in each thinking cycle. New thinking cycles both ensure continuity and potentially offer a creative new version of the previous cycles.\
-A personal ontology is necessary for orientation and action. Without such an organisation, experience would not become meaningful in a way that supports purposeful action.\
-Every personal ontology is necessarily limited. Since no individual experiences everything and human understanding is situated and experiential, no one can develop all concept possible nor can establish all possible relations between these concepts. No individual is capable of establishing a personal ontology that encompasses everything.
+Human beings organise their experiences through a distinctive relational organisation of selected relevant concepts. This organisation constitutes their personal ontology: the framework through which they understand reality and orient themselves towards it.\
+A personal ontology incorporates experiences, prior interpretations, knowledge, expectations, social relations, and other elements of an individual's understanding of reality. It is neither fixed nor complete. It is continuously maintained and potentially revised through successive thinking cycles. Each cycle draws on previous configurations, thereby maintaining continuity while also allowing for their modification and creative reorganisation.\
+A personal ontology is necessary for orientation and action. Without an organisation of concepts and relations, experience would not acquire the meaning and coherence required to support purposeful action.\
+Every personal ontology is necessarily limited. Individuals cannot experience everything, develop every possible concept, or establish every possible relation between concepts. Their selection and organisation of concepts and relations therefore provide a necessarily partial understanding of reality. No individual can establish a personal ontology that encompasses everything.
 ## II. The problem of individual self-correction and survival
 **4. Autonomy**\
 Autonomy is both a basic human need and a capacity: the capacity to constitute and articulate one's own personal ontology. It enables individuals to develop and express their distinctive understanding of reality.\
-Autonomy does not mean independence from experience or from others. It means that the constitution of one's understanding cannot simply be delegated to them. It also includes the capacity to examine and correct one's own understanding.
+Autonomy does not mean independence from experience or from others. It means that the constitution of one's understanding cannot simply be delegated to them.\
+Autonomy includes the capacity to examine, question, and correct one's own understanding. However, individuals necessarily exercise this capacity through their existing personal ontology: the concepts, relations, and interpretative resources available to them. Since this ontology is necessarily incomplete, individuals cannot fully establish its limitations using only the resources it provides. Self-correction therefore remains incomplete and does not necessarily improve the capacity of a personal ontology to support survival.\
 
 **5. Epistemic incompleteness**\
 Because personal ontologies are constituted through necessarily limited experiences and interpretations, they are necessarily incomplete. Individuals cannot establish from within their own ontology that it exhausts reality or that its selection of concepts and relations is adequate.\
