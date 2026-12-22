@@ -58,7 +58,7 @@ Autopoiesis, as applied here to personal ontology, concerns the ongoing relation
 
 ## III. The conditions of encounter
 **8. Otherness and the Other**\
-The need for self-correction establishes the need for access to sources of difference beyond one's own personal ontology. Such difference can be encountered through new experiences and through other personal ontologies. New experiences can provide access to unstructured experiental differences; an Other provides contact with experiences organised through a different relational organisation of concepts. The Other can expose aspects of reality, relations and questions that one's own ontology does not make visible.\
+The need for self-correction establishes the need for access to sources of difference beyond one's own personal ontology. Such difference can be encountered through new experiences and through other personal ontologies. New experiences can provide access to unstructured experiential differences; an Other provides contact with experiences organised through a different relational organisation of concepts. The Other can expose aspects of reality, relations and questions that one's own ontology does not make visible.\
 The possibility of self-correction consequently depends not only on encountering new experiences, but also on preserving access to other people as autonomous sources of ontologies.
 
 **9. Leeway and ma**\
