@@ -33,9 +33,9 @@ Autonomy does not mean independence from experience or from others. It means tha
 Autonomy includes the capacity to examine, question, and correct one's own understanding. However, individuals necessarily exercise this capacity through their existing personal ontology: the concepts, relations, and interpretative resources available to them. Since this ontology is necessarily incomplete, individuals cannot fully establish its limitations using only the resources it provides. Self-correction therefore remains incomplete and does not necessarily improve the capacity of a personal ontology to support survival.
 
 **5. Epistemic incompleteness**\
-Because personal ontologies are constituted through necessarily limited experiences and interpretations, they are necessarily incomplete. Individuals cannot establish from within their own ontology that it exhausts reality or that its selection of concepts and relations is adequate.\
-This is a structural limitation, not merely an information deficit. More information and experience may improve an ontology without necessarily revealing what its existing organisation makes inaccessible.\
-The incompleteness of personal ontologies establishes the need for continued self-correction and access to what exceeds one's existing understanding.
+Since self-correction remains incomplete and does not necessarily improve the capacity of a personal ontology to support survival, it requires access to sources beyond the individual's own ontology.\
+These sources include new experiences and experiences organised through other people's personal ontologies. The latter provide access not merely to different experiences, but also to different selections and relational organisations of concepts. They can therefore make aspects of reality accessible that an individual's own ontology cannot adequately accommodate or recognise.\
+External sources do not guarantee improvement. They provide the conditions and opportunities for individuals to reconsider their existing concepts, relations, and interpretations, and thereby improve the capacity of their personal ontology to support survival
 
 **6. Autopoiesis, survival and individual resilience**\
 Human beings seek to maintain and reproduce themselves as functioning, meaningful organisations of reality. This involves two interdependent processes:
