@@ -29,24 +29,24 @@ Every personal ontology is necessarily limited. Individuals cannot experience ev
 
 ## II. The problem of individual self-correction and survival
 **4. Autonomy**\
-Autonomy is both a basic human need and a capacity: the capacity to constitute and articulate one's own personal ontology. It enables individuals to develop and express their distinctive understanding of reality.\
+Autonomy is both a basic human need and the capacity to constitute and articulate one's own personal ontology. It enables individuals to develop and express their distinctive understanding of reality.\
 Autonomy does not mean independence from experience or from others. It means that the constitution of one's understanding cannot simply be delegated to them.\
 Autonomy includes the capacity to examine, question, and correct one's own understanding. However, individuals necessarily exercise this capacity through their existing personal ontology: the concepts, relations, and interpretative resources available to them. Since this ontology is necessarily incomplete, individuals cannot fully establish its limitations using only the resources it provides. Self-correction therefore remains incomplete and does not necessarily improve the capacity of a personal ontology to support survival.
 
 **5. Epistemic incompleteness**\
-Since self-correction remains incomplete and does not necessarily improve the capacity of a personal ontology to support survival, it requires access to sources beyond the individual's own ontology.\
-These sources include new experiences and experiences organised through other people's personal ontologies. The latter provide access not merely to different experiences, but also to different selections and relational organisations of concepts. They can therefore make aspects of reality accessible that an individual's own ontology cannot adequately accommodate or recognise.\
-External sources do not guarantee improvement. They provide the conditions and opportunities for individuals to reconsider their existing concepts, relations, and interpretations, and thereby improve the capacity of their personal ontology to support survival.
+Since self-correction remains incomplete and does not necessarily improve the capacity of a personal ontology to support survival, improving that capacity requires access to sources beyond the individual's existing ontology.\
+These sources encompass new experiences and experiences organised through other people's personal ontologies. New experiences provide additional experiential material through which existing concepts, relations, and interpretations can be reconsidered. Experiences organised through other people's personal ontologies provide access not merely to different experiences, but also to different selections and relational organisations of concepts. They can make aspects of reality accessible that an individual's own ontology cannot accommodate or recognise.\
+External sources do not guarantee improvement. They provide the conditions and opportunities for individuals to reconsider their existing concepts, relations, and interpretations, and thereby potentially improve the capacity of their personal ontology to support survival.
 
 **6. Autopoiesis, survival and individual resilience**\
-Human survival requires the capacity to develop strategies to respond to the demands and challenges of the environment. This capacity is called resilience.\
-The levels of experienced fulfilment of the three basic human needs – autonomy, belonging, and achievement – shape an individual's resilience. Their combined fulfilment constitutes psychosocial integration.\
+Resilience is the capacity to develop and apply strategies that enable survival in response to the demands and challenges of the environment.\
+The levels of experienced fulfilment of the three basic human needs—autonomy, belonging, and achievement—shape an individual's resilience. Their combined fulfilment constitutes psychosocial integration.\
 Maintaining survival involves two interdependent processes:
 - Auto-preservation: maintaining the organisation that enables continued existence.
 - Auto-correction: revising that organisation when its existing configuration becomes inadequate.
 
-The relationship between psychosocial integration, resilience, and survival is potentially self-reinforcing. High levels of psychosocial integration strengthen resilience, increasing the capacity to develop effective survival strategies and thereby enhancing the chances of survival. Successful adaptation and survival can, in turn, reinforce psychosocial integration.\
-Conversely, low levels of psychosocial integration or psychosocial dislocation diminish resilience, reducing the capacity to develop effective survival strategies and diminishing the chances of survival. This may further undermine psychosocial integration. Such negative dynamics can reach a point at which existing strategies no longer sustain survival, necessitating radical auto-correction: a fundamental reorganisation of personal ontology.\
+The relationship between psychosocial integration, resilience, and survival generates self-reinforcing dynamics. High levels of psychosocial integration strengthen resilience, increasing the capacity to develop and apply effective survival strategies and thereby enhancing the chances of survival. Successful adaptation and survival can, in turn, reinforce psychosocial integration.\
+Conversely, low levels of psychosocial integration, or psychosocial dislocation, can diminish resilience, reducing the capacity to develop and apply effective survival strategies and thereby diminishing the chances of survival. This may further undermine psychosocial integration, reinforcing the negative dynamic. Such negative dynamics can reach a point at which existing strategies no longer adequately support survival. Sustaining survival may then require radical auto-correction: a fundamental reorganisation of personal ontology. The capacity to undertake such correction depends, among other things, on access to external experiences and alternative personal ontologies.\
 Autopoiesis, as applied here to personal ontology, concerns the ongoing relationship between auto-preservation and auto-correction. Its sustainability depends on maintaining sufficient continuity while remaining capable of correcting the organisation that sustains it.
 ## III. The conditions of encounter
 **7. Otherness and the Other**\
