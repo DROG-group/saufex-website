@@ -9,7 +9,8 @@ draft: true
 ---
 ## I. The human condition
 **1. Human experience**\
-Experience is the common denominator of human existence. All human beings experience the world and themselves, but they do not have identical experiences. Experience is the basis through which people encounter their environment, themselves and others. It is also the medium through which they develop their understanding of reality.\
+Experience is the common denominator of human existence. All human beings experience the world and themselves, but they do not have identical experiences.\
+Experience is the basis through which people encounter their environment, themselves and others. It is also the medium through which they develop their understanding of reality.\
 Experience is both the starting point and a continuing condition of human understanding. It is the alpha and omega of human being and understanding. Since no individual can experience everything, no individual's understanding can encompass everything. This establishes the necessary incompleteness of personal understanding.
 
 **2. Basic human needs**\
