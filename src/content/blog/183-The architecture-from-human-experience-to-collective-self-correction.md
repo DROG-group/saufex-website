@@ -24,7 +24,7 @@ These needs are universal, but their meaning and fulfilment are mediated by expe
 **3. Personal ontology**\
 Human beings organise their experiences through a distinctive relational organisation of selected relevant concepts. This organisation constitutes their personal ontology: the framework through which they understand reality and orient themselves within it.\
 A personal ontology incorporates experiences, prior interpretations, knowledge, expectations, social relations, and other elements. It is neither fixed nor complete. It is continuously maintained and potentially revised through successive cycles of thinking, each drawing on previous configurations while allowing modification and creative reorganisation.\
-A personal ontology is necessary for orientation and action. By organising concepts and relations, it gives experience the meaning and coherence required for purposeful action—that is, action directed towards improving one's chances of survival.\
+A personal ontology is necessary for orientation and action. By organising concepts and relations, it gives experience the meaning and coherence required for purposeful action, that is, action directed towards improving one's chances of survival.\
 Every personal ontology is necessarily limited. Individuals cannot experience everything, and the experiences and cognitive capacities available to them constrain both the concepts they can develop and the relations they can establish between those concepts. Consequently, the selection and organisation of concepts produce an understanding of reality that is necessarily partial. No individual can establish a personal ontology that encompasses everything.
 
 ## II. The problem of individual self-correction and survival
