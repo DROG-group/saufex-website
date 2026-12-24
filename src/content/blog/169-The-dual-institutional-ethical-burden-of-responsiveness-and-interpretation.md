@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-25"
 updated: "2026-12-25"
 description: "Institutions involving citizen voices have to accept specific responsibilities."
-draft: true
+draft: false
 ---
 ## Introduction
 In recent reflections on designing for self-correction in [blog post 167](https://saufex.eu/insights/167-Designing-for-self-correction-From-theory-to-practice/) and the ethical limits of the Other when represented in [blog post 168](https://saufex.eu/insights/168-The-dead-cannot-resist-totalization/), two distinct but deeply interconnected ethical pillars emerge for any institution inviting citizen participation. Taken together, they reveal a paradox: if institutions fail to meet their ethical obligations toward participating citizens, they risk inflicting similar damage on societal resilience as the manipulated information they claim to deal with. 
