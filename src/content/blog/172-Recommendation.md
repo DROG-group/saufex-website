@@ -8,7 +8,7 @@ description: "Enhance societal resilience through decision-making on manipulated
 draft: true
 ---
 ## Introduction
-Enhancing societal resilience should be the guiding objective of whole-of-society approach to decision-making regarding manipulated information. This requires the implementation of two complementary forms of participation: decentralization, involving independent sources of knowledge and judgment, and democratization, involving the general public. Neither form of participation is sufficient on its own.
+Strengthening societal resilience should be the guiding objective of whole-of-society approach to decision-making regarding manipulated information. This requires the implementation of two complementary forms of participation: decentralization, involving independent sources of knowledge and judgment, and democratization, involving the general public. Neither form of participation is sufficient on its own.
 ## Decentralization
 Decentralization preserves independent sources of knowledge and judgment:
 - Strengthens societal resilience through enhancing independent experts' levels of experienced autonomy, and achievement. 
