@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-28"
 updated: "2026-12-28"
 description: "Fourteen stages of listening, reflecting, and evaluating."
-draft: true
+draft: false
 ---
 ## I. Recognising and suspending your own starting point
 1. Recognise your own starting point. You inevitably approach another perspective through your existing personal ontology. Be aware that it shapes what you notice, consider relevant and initially find difficult to understand. Do not assume that it provides the appropriate framework for understanding the Other.
