@@ -4,7 +4,7 @@ slug: "181-From-Being-Heard-to-Having-Influence-Three-Dimensions-of-Democratic-S
 author: "Onno Hansen-Staszyński"
 date: "2027-01-22"
 updated: "2027-01-22"
-description: "A brief description of the post (shown in blog listing)."
+description: "On inclusion."
 draft: true
 ---
 ## Abstract
