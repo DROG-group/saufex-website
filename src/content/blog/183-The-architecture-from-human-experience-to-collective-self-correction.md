@@ -1,6 +1,6 @@
 ---
 title: "(183) The architecture: from human experience to collective self-correction"
-slug: "183-The architecture-from-human-experience-to-collective-self-correction"
+slug: "183-The-architecture-from-human-experience-to-collective-self-correction"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-27"
 updated: "2025-01-27"
