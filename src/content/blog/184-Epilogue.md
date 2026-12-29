@@ -4,7 +4,7 @@ slug: "184-Epilogue"
 author: "Onno Hansen-Staszyński"
 date: "2027-01-29"
 updated: "2027-01-29"
-description: "Identifying what remains possible and what remains to be done."
+description: "Identifying what is possible and what remains to be done."
 draft: true
 ---
 Levinas wrote in *Totality and Infinity*: “The face resists possession, resists my powers. In its epiphany, in expression, the sensible, still graspable, turns into total resistance to the grasp.” \
