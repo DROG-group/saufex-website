@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2026-12-30"
 updated: "2026-12-30"
 description: "On what the concepts have in common and how they radically differ."
-draft: true
+draft: false
 --- 
 ## Introduction
 Often decentralisation is confused with fragmentation. Both describe systems where the individual parts do not neatly add up to a single, coherent whole.
