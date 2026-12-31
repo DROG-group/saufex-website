@@ -5,7 +5,7 @@ author: "Onno Hansen-Staszyński"
 date: "2027-01-01"
 updated: "2027-01-01"
 description: "Enhance societal resilience through decision-making on manipulated information by means of decentralized and democratized participation. Ensure that all institutions uphold the ethical duties of responsiveness and interpretative restraint."
-draft: true
+draft: false
 ---
 ## Introduction
 Strengthening societal resilience should be the guiding objective of whole-of-society approach to decision-making regarding manipulated information. This requires the implementation of two complementary forms of participation: decentralization, involving independent sources of knowledge and judgment, and democratization, involving the general public. Neither form of participation is sufficient on its own.
